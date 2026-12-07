@@ -1,0 +1,27 @@
+
+
+#d1{
+    height: 1000px;
+    width: 100%;
+    /* margin: 0 auto; */
+      border: 10px black;
+      /* background-color: aqua; */
+}
+#d2{
+    height:800px;
+    width: 400px;
+     margin:  auto;
+    
+     border: 50px black;
+     /* background-color: red; */
+
+}
+#Register{
+   background-color: blue;
+   height: 40px;
+   width: 220px;
+   border-radius: 10%;
+}
+a{
+    text-decoration: none;
+}
