@@ -59,5 +59,5 @@ document.getElementById("searchProduct").addEventListener("input",(e)=>{
 function details(productid){
     // console.log(productid);
     localStorage.setItem("productid",productid);
-    window.location.href="../Details/details.html";
+    window.location.href="./Details/details.html";
 }

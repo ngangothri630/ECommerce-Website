@@ -23,7 +23,7 @@ document.addEventListener("DOMContentLoaded",()=>{
 
                 </main>`;
             document.getElementById("BackToHome").addEventListener("click",()=>{
-                window.location.href="../Home/index.html";
+                window.location.href="../index.html";
             });
             document.getElementById("addToCart").addEventListener("click",()=>{
                 cartproducts(selectedProduct)
